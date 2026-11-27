@@ -1,0 +1,35 @@
+{
+  "by_level": [
+    {
+      "level": "L1",
+      "requests": 280,
+      "point_on_target": 264,
+      "point_on_target_rate": 0.9428571428571428,
+      "reference_pairs": 260,
+      "mean_reference_error_px": 19.912246768631125,
+      "no_pick": 0,
+      "model_errors": 0
+    },
+    {
+      "level": "L2",
+      "requests": 216,
+      "point_on_target": 203,
+      "point_on_target_rate": 0.9398148148148148,
+      "reference_pairs": 216,
+      "mean_reference_error_px": 20.984197176132277,
+      "no_pick": 0,
+      "model_errors": 0
+    },
+    {
+      "level": "L3",
+      "requests": 50,
+      "point_on_target": 31,
+      "point_on_target_rate": 0.62,
+      "reference_pairs": 0,
+      "mean_reference_error_px": null,
+      "no_pick": 0,
+      "model_errors": 0
+    }
+  ],
+  "robot_executed": false
+}

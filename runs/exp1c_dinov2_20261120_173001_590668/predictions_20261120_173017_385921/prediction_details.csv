@@ -1,0 +1,547 @@
+sample_id,level,request,status,selected_view,point_on_target,reference_error_px
+scene001/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,9.03216499781324
+scene001/request03,L1,Pick up the plain white cup.,PICK,sw,True,10.337005274626545
+scene004/request02,L1,Pick up the blue cup with a leaf pattern.,PICK,sw,True,1.4266071491341494
+scene004/request04,L1,Pick up the green cup with stripes.,PICK,sw,True,4.732519467977395
+scene004/request05,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,8.069760278116208
+scene006/request02,L1,Pick up the plain black cup.,PICK,sw,True,0.8340089267270414
+scene006/request03,L1,Pick up the green cup with a bird pattern.,PICK,sw,True,7.021862060458981
+scene011/request02,L1,Pick up the plain black cup.,PICK,sw,True,1.3657738611566745
+scene011/request03,L1,Pick up the green cup with a bird pattern.,PICK,sw,True,7.566191191292891
+scene016/request05,L1,Pick up the white cup with stripes.,PICK,sw,True,8.34227603340264
+scene019/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,9.61706718797405
+scene019/request04,L1,Pick up the white cup with a bird pattern.,PICK,sw,False,115.60652698730796
+scene022/request01,L1,Pick up the black cup with a flower pattern.,PICK,se,True,
+scene024/request01,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,5.631565956446392
+scene024/request03,L1,Pick up the plain yellow cup.,PICK,sw,False,144.21561418416096
+scene029/request03,L1,Pick up the plain green cup.,PICK,sw,True,3.5762946937467284
+scene030/request03,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,
+scene031/request03,L1,Pick up the yellow cup with stripes.,PICK,sw,True,5.383935593178753
+scene043/request03,L1,Pick up the white cup with a leaf pattern.,PICK,sw,True,9.457636930444185
+scene044/request01,L1,Pick up the plain blue cup.,PICK,sw,True,3.953093673070459
+scene051/request03,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,
+scene051/request04,L1,Pick up the yellow cup with a bird pattern.,PICK,sw,True,1.7729702843607287
+scene051/request05,L1,Pick up the plain yellow cup.,PICK,sw,True,58.955775055684455
+scene064/request03,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,
+scene066/request03,L1,Pick up the plain green cup.,PICK,sw,True,2.5441184660398872
+scene067/request02,L1,Pick up the red cup with stripes.,PICK,sw,True,4.731876479817692
+scene067/request04,L1,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,5.926226459383425
+scene069/request01,L1,Pick up the black cup with stripes.,PICK,sw,True,7.961419228121469
+scene069/request03,L1,Pick up the plain blue cup.,PICK,sw,True,2.448578945845979
+scene069/request04,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,6.4994634103201285
+scene080/request01,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,
+scene080/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,6.773897662149445
+scene080/request04,L1,Pick up the plain white cup.,PICK,sw,True,37.662930722636005
+scene088/request01,L1,Pick up the black cup with a flower pattern.,PICK,sw,True,5.783722373011775
+scene088/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,6.551942983044183
+scene089/request01,L1,Pick up the red cup with a bird pattern.,PICK,sw,True,3.8529613087005736
+scene089/request03,L1,Pick up the white cup with stripes.,PICK,sw,True,7.255754839027323
+scene089/request04,L1,Pick up the yellow cup with a bird pattern.,PICK,sw,True,4.549646433865774
+scene090/request01,L1,Pick up the green cup with a bird pattern.,PICK,sw,True,6.335232072615795
+scene093/request02,L1,Pick up the plain red cup.,PICK,sw,True,81.48392482859205
+scene095/request01,L1,Pick up the plain black cup.,PICK,sw,True,5.167225051392656
+scene095/request02,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,5.822287374876207
+scene099/request01,L1,Pick up the green cup with a bird pattern.,PICK,sw,True,2.4000551169307642
+scene099/request03,L1,Pick up the plain yellow cup.,PICK,sw,False,102.5331115489685
+scene105/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,7.976485683987276
+scene106/request01,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,6.880890090187876
+scene106/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,2.4307850454712394
+scene106/request04,L1,Pick up the plain white cup.,PICK,sw,True,11.418761530648101
+scene114/request02,L1,Pick up the black cup with a leaf pattern.,PICK,sw,True,2.2726942015606966
+scene114/request05,L1,Pick up the white cup with stripes.,PICK,sw,True,2.819222683881413
+scene115/request02,L1,Pick up the red cup with stripes.,PICK,sw,True,12.801237856369985
+scene117/request01,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,5.498150021553568
+scene117/request03,L1,Pick up the plain yellow cup.,PICK,sw,True,4.618280581846383
+scene121/request03,L1,Pick up the yellow cup with stripes.,PICK,sw,True,5.054549032552248
+scene132/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,9.067133421005837
+scene132/request04,L1,Pick up the white cup with a bird pattern.,PICK,sw,False,115.43817940466235
+scene133/request01,L1,Pick up the blue cup with stripes.,PICK,sw,True,4.5652402526394615
+scene133/request02,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,2.6903832980706914
+scene139/request01,L1,Pick up the blue cup with stripes.,PICK,sw,True,5.3513373798335335
+scene139/request04,L1,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,0.6786759237135948
+scene142/request05,L1,Pick up the plain green cup.,PICK,sw,True,6.141673838122963
+scene144/request02,L1,Pick up the plain black cup.,PICK,sw,False,323.79607385072205
+scene144/request03,L1,Pick up the green cup with a bird pattern.,PICK,sw,True,7.476720680022937
+scene149/request04,L1,Pick up the green cup with stripes.,PICK,sw,True,4.046948982841135
+scene149/request05,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,
+scene151/request03,L1,Pick up the white cup with a bird pattern.,PICK,sw,True,3.17185634838925
+scene152/request01,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,3.0816822295560358
+scene152/request03,L1,Pick up the plain white cup.,PICK,sw,True,6.121517136038804
+scene153/request01,L1,Pick up the blue cup with stripes.,PICK,sw,True,5.564989260399739
+scene159/request03,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,
+scene162/request03,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,
+scene162/request04,L1,Pick up the yellow cup with a bird pattern.,PICK,sw,True,1.8412522505503366
+scene162/request05,L1,Pick up the plain yellow cup.,PICK,sw,False,63.56999710308204
+scene164/request04,L1,Pick up the green cup with stripes.,PICK,sw,True,5.034975802652186
+scene164/request05,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,8.64813545133788
+scene173/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,7.165581295713626
+scene173/request02,L1,Pick up the plain white cup.,PICK,sw,True,2.7970923154200054
+scene175/request02,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,7.462332746416693
+scene181/request05,L1,Pick up the white cup with stripes.,PICK,sw,True,2.992911416976847
+scene185/request01,L1,Pick up the red cup with a bird pattern.,PICK,sw,True,2.1556266761811567
+scene185/request03,L1,Pick up the white cup with stripes.,PICK,sw,False,154.02374081920453
+scene185/request04,L1,Pick up the yellow cup with a bird pattern.,PICK,sw,True,6.157836777113014
+scene196/request01,L1,Pick up the black cup with a flower pattern.,PICK,se,True,
+scene207/request01,L1,Pick up the black cup with a bird pattern.,PICK,sw,True,5.147004468040069
+scene212/request01,L1,Pick up the plain blue cup.,PICK,sw,True,4.916586168590554
+scene212/request04,L1,Pick up the white cup with a leaf pattern.,PICK,sw,True,5.234733094236076
+scene224/request01,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,4.777474812626536
+scene224/request03,L1,Pick up the yellow cup with stripes.,PICK,sw,True,4.436247012066184
+scene225/request02,L1,Pick up the blue cup with a leaf pattern.,PICK,sw,True,6.070598287691715
+scene225/request03,L1,Pick up the white cup with a bird pattern.,PICK,sw,True,
+scene227/request02,L1,Pick up the blue cup with a leaf pattern.,PICK,sw,True,10.60794389866696
+scene227/request03,L1,Pick up the white cup with a bird pattern.,PICK,sw,True,
+scene236/request02,L1,Pick up the plain red cup.,PICK,sw,False,268.03935667705576
+scene236/request05,L1,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,3.587203167357228
+scene239/request02,L1,Pick up the blue cup with stripes.,PICK,sw,True,1.0802260745053718
+scene239/request03,L1,Pick up the white cup with a leaf pattern.,PICK,sw,True,61.66470062496346
+scene240/request02,L1,Pick up the blue cup with a leaf pattern.,PICK,sw,True,7.137610853450059
+scene240/request03,L1,Pick up the white cup with a bird pattern.,PICK,sw,True,2.6393946768409204
+scene241/request01,L1,Pick up the red cup with a bird pattern.,PICK,sw,True,3.0879282253866713
+scene241/request03,L1,Pick up the white cup with stripes.,PICK,sw,True,7.552159616507099
+scene241/request04,L1,Pick up the yellow cup with a bird pattern.,PICK,sw,True,4.488882470367359
+scene243/request01,L1,Pick up the black cup with a bird pattern.,PICK,sw,True,5.339111751737965
+scene243/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,5.92067804300719
+scene251/request02,L1,Pick up the plain red cup.,PICK,sw,True,7.723561224555635
+scene251/request04,L1,Pick up the white cup with a flower pattern.,PICK,sw,True,6.608946828353904
+scene251/request05,L1,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,125.55518311626153
+scene258/request01,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,1.395381477635768
+scene259/request02,L1,Pick up the blue cup with a leaf pattern.,PICK,sw,True,7.23747435396494
+scene259/request03,L1,Pick up the white cup with a bird pattern.,PICK,sw,True,2.199205113145497
+scene260/request02,L1,Pick up the black cup with stripes.,PICK,sw,True,3.7397469813369093
+scene260/request03,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,6.201073235023879
+scene265/request01,L1,Pick up the red cup with a bird pattern.,PICK,sw,True,3.1802587768115678
+scene265/request03,L1,Pick up the white cup with stripes.,PICK,sw,True,2.914873805545484
+scene265/request04,L1,Pick up the yellow cup with a bird pattern.,PICK,sw,True,2.996714881493146
+scene277/request03,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,5.440111657007069
+scene283/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,9.12215720028014
+scene300/request02,L1,Pick up the plain red cup.,PICK,sw,False,103.91217302848949
+scene300/request05,L1,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,
+scene303/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,6.749133110949193
+scene305/request01,L1,Pick up the black cup with a flower pattern.,PICK,sw,True,2.36117216614541
+scene305/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,6.316644610780248
+scene312/request05,L1,Pick up the plain green cup.,PICK,sw,True,2.705256184250338
+scene313/request01,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,
+scene313/request03,L1,Pick up the plain white cup.,PICK,sw,True,7.907608455555903
+scene316/request05,L1,Pick up the plain green cup.,PICK,sw,True,2.756152412689741
+scene320/request03,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,2.5062044863792567
+scene323/request02,L1,Pick up the red cup with stripes.,PICK,sw,True,4.686920685832399
+scene328/request02,L1,Pick up the plain red cup.,PICK,sw,True,7.594685005632493
+scene332/request05,L1,Pick up the plain green cup.,PICK,sw,True,5.757746392428432
+scene337/request03,L1,Pick up the white cup with a leaf pattern.,PICK,sw,True,8.241895669419318
+scene340/request03,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,6.50688006149794
+scene345/request03,L1,Pick up the white cup with a bird pattern.,PICK,sw,True,2.8755117730560666
+scene355/request02,L1,Pick up the red cup with stripes.,PICK,sw,True,4.643377897384964
+scene355/request04,L1,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,5.65158070211522
+scene356/request01,L1,Pick up the blue cup with stripes.,PICK,sw,True,5.457783024070386
+scene360/request01,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,2.614769057521193
+scene360/request03,L1,Pick up the yellow cup with stripes.,PICK,sw,True,4.265170199963466
+scene366/request01,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,
+scene366/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,6.786407592017555
+scene366/request04,L1,Pick up the plain white cup.,PICK,sw,True,37.33747813837579
+scene370/request01,L1,Pick up the plain black cup.,PICK,sw,True,7.1163749215255905
+scene370/request02,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,6.325559392995819
+scene376/request03,L1,Pick up the plain blue cup.,PICK,sw,True,4.455268307185136
+scene376/request04,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,9.990949304977066
+scene387/request01,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,7.616029939742835
+scene387/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,2.9191552959593126
+scene387/request04,L1,Pick up the plain white cup.,PICK,sw,True,13.587235062694887
+scene389/request02,L1,Pick up the black cup with stripes.,PICK,sw,True,3.941998688167445
+scene389/request03,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,5.668255873048586
+scene389/request04,L1,Pick up the yellow cup with a bird pattern.,PICK,sw,True,2.8723254681492585
+scene392/request02,L1,Pick up the plain red cup.,PICK,sw,True,6.695673750945977
+scene392/request04,L1,Pick up the yellow cup with stripes.,PICK,sw,True,5.15126202751683
+scene396/request02,L1,Pick up the blue cup with a leaf pattern.,PICK,sw,True,1.251909049890392
+scene396/request04,L1,Pick up the green cup with stripes.,PICK,sw,True,5.117082478450194
+scene396/request05,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,7.059988256307635
+scene398/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,5.000997823004439
+scene398/request04,L1,Pick up the white cup with a bird pattern.,PICK,sw,True,7.813677087387796
+scene400/request05,L1,Pick up the white cup with stripes.,PICK,sw,True,2.568470848224441
+scene409/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,5.143553797130786
+scene409/request04,L1,Pick up the white cup with a bird pattern.,PICK,sw,True,7.057908067389851
+scene423/request02,L1,Pick up the plain red cup.,PICK,sw,True,6.177887849381757
+scene423/request04,L1,Pick up the yellow cup with stripes.,PICK,sw,True,21.87655260660077
+scene427/request01,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,
+scene427/request03,L1,Pick up the plain white cup.,PICK,sw,True,10.758990758485684
+scene430/request01,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,2.9113878473042045
+scene431/request02,L1,Pick up the plain red cup.,PICK,sw,False,103.08628461124965
+scene431/request05,L1,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,
+scene433/request02,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,7.3090416690981845
+scene435/request01,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,3.0032211128185993
+scene435/request03,L1,Pick up the plain white cup.,PICK,sw,True,5.073394110225046
+scene442/request05,L1,Pick up the plain green cup.,PICK,sw,True,5.875916095579911
+scene449/request01,L1,Pick up the plain blue cup.,PICK,sw,True,4.308943663042451
+scene453/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,7.138790211107691
+scene455/request01,L1,Pick up the blue cup with stripes.,PICK,sw,True,9.197263752889938
+scene455/request02,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,1.63283694969927
+scene463/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,7.375094558157274
+scene466/request01,L1,Pick up the black cup with a bird pattern.,PICK,sw,True,6.2600372083699245
+scene466/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,7.3453769146105845
+scene468/request01,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,7.745635265078284
+scene468/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,8.42426037804307
+scene468/request04,L1,Pick up the plain white cup.,PICK,sw,True,4.293091773769775
+scene472/request01,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,2.280777523432734
+scene477/request03,L1,Pick up the plain yellow cup.,PICK,sw,True,5.816479707597331
+scene478/request03,L1,Pick up the plain yellow cup.,PICK,sw,True,8.001563181683576
+scene481/request01,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,4.01819747786237
+scene482/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,4.392232940276603
+scene482/request02,L1,Pick up the plain white cup.,PICK,sw,True,2.6131629817298996
+scene488/request01,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,5.5987759929821665
+scene488/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,8.323865150675164
+scene488/request04,L1,Pick up the plain white cup.,PICK,sw,True,37.726682846291645
+scene520/request03,L1,Pick up the white cup with a leaf pattern.,PICK,sw,True,12.005729147405074
+scene521/request02,L1,Pick up the plain black cup.,PICK,sw,False,286.80800838108604
+scene521/request03,L1,Pick up the green cup with a bird pattern.,PICK,sw,True,
+scene521/request04,L1,Pick up the yellow cup with stripes.,PICK,sw,True,5.687595807600809
+scene524/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,9.043696446831122
+scene526/request02,L1,Pick up the plain black cup.,PICK,sw,False,340.04338448734404
+scene526/request03,L1,Pick up the green cup with a bird pattern.,PICK,sw,True,
+scene526/request04,L1,Pick up the yellow cup with stripes.,PICK,sw,True,6.121760730716911
+scene527/request01,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,3.363807576119819
+scene528/request01,L1,Pick up the black cup with a bird pattern.,PICK,sw,True,6.048957808074093
+scene530/request02,L1,Pick up the black cup with stripes.,PICK,sw,True,3.661851144587165
+scene530/request03,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,6.2032665285072195
+scene532/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,6.548216591940286
+scene536/request01,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,2.8069550731951796
+scene537/request02,L1,Pick up the plain black cup.,PICK,sw,True,1.8619304478116525
+scene537/request03,L1,Pick up the green cup with a bird pattern.,PICK,sw,True,5.9483530237458595
+scene538/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,1.6136573270609669
+scene547/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,4.294600618290385
+scene547/request03,L1,Pick up the plain white cup.,PICK,sw,False,272.3071973190339
+scene548/request01,L1,Pick up the green cup with a bird pattern.,PICK,sw,True,2.1871966664713822
+scene548/request03,L1,Pick up the plain yellow cup.,PICK,sw,False,103.12143918497361
+scene550/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,7.609925444100938
+scene550/request02,L1,Pick up the plain white cup.,PICK,sw,True,2.2778894409026544
+scene551/request01,L1,Pick up the plain blue cup.,PICK,sw,True,4.137800291083328
+scene551/request04,L1,Pick up the white cup with a leaf pattern.,PICK,sw,True,8.00183653100592
+scene559/request04,L1,Pick up the green cup with stripes.,PICK,sw,True,5.268792413522308
+scene559/request05,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,8.428360210202541
+scene563/request01,L1,Pick up the red cup with a bird pattern.,PICK,sw,True,3.090647888496606
+scene563/request03,L1,Pick up the white cup with stripes.,PICK,sw,True,4.557808763197955
+scene563/request04,L1,Pick up the yellow cup with a bird pattern.,PICK,sw,True,3.043795173780269
+scene565/request02,L1,Pick up the red cup with stripes.,PICK,sw,True,5.028722306550294
+scene567/request01,L1,Pick up the black cup with a bird pattern.,PICK,sw,True,6.279717945616878
+scene567/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,2.7826334708304943
+scene570/request03,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,2.455834364251743
+scene575/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,4.403228995386661
+scene575/request03,L1,Pick up the plain white cup.,PICK,sw,False,272.7732517392027
+scene585/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,2.8354015561475068
+scene585/request04,L1,Pick up the white cup with a bird pattern.,PICK,sw,True,9.184416624222266
+scene591/request02,L1,Pick up the black cup with stripes.,PICK,sw,True,4.033739638955067
+scene591/request03,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,5.99078417389336
+scene591/request04,L1,Pick up the yellow cup with a bird pattern.,PICK,sw,True,3.2542937666854215
+scene595/request02,L1,Pick up the red cup with stripes.,PICK,sw,True,11.389387109668313
+scene599/request03,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,3.8186346273165164
+scene600/request02,L1,Pick up the plain red cup.,PICK,sw,True,7.459866045490518
+scene606/request02,L1,Pick up the plain red cup.,PICK,sw,False,268.2343748315627
+scene606/request05,L1,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,3.101295899974487
+scene608/request05,L1,Pick up the plain green cup.,PICK,sw,True,6.417655736138836
+scene620/request01,L1,Pick up the blue cup with stripes.,PICK,sw,True,5.444683055524771
+scene620/request04,L1,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,0.8077065039051835
+scene623/request04,L1,Pick up the green cup with stripes.,PICK,sw,True,3.082236696699142
+scene623/request05,L1,Pick up the red cup with a flower pattern.,PICK,sw,True,
+scene627/request01,L1,Pick up the black cup with stripes.,PICK,sw,True,8.006480909039995
+scene627/request03,L1,Pick up the plain blue cup.,PICK,sw,True,2.8109080816174594
+scene627/request04,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,6.780495453586468
+scene633/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,9.049795599288963
+scene633/request03,L1,Pick up the plain white cup.,PICK,sw,True,9.335924709782159
+scene634/request03,L1,Pick up the plain blue cup.,PICK,sw,True,3.6233034692111628
+scene634/request04,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,36.25434871811925
+scene636/request03,L1,Pick up the white cup with a leaf pattern.,PICK,sw,True,8.426718067098005
+scene639/request03,L1,Pick up the blue cup with a flower pattern.,PICK,sw,True,
+scene649/request02,L1,Pick up the black cup with a leaf pattern.,PICK,sw,True,1.7064353657908817
+scene649/request05,L1,Pick up the white cup with stripes.,PICK,sw,True,8.481267043805865
+scene652/request01,L1,Pick up the plain blue cup.,PICK,sw,True,2.816743779062238
+scene653/request01,L1,Pick up the black cup with a bird pattern.,PICK,sw,True,6.24819338334374
+scene653/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,2.4906109986949723
+scene656/request02,L1,Pick up the blue cup with stripes.,PICK,sw,True,1.437198230177058
+scene656/request03,L1,Pick up the white cup with a leaf pattern.,PICK,sw,True,5.6403756952569655
+scene658/request01,L1,Pick up the green cup with a bird pattern.,PICK,sw,True,6.74539901315293
+scene662/request03,L1,Pick up the plain blue cup.,PICK,sw,True,4.029250215994335
+scene662/request04,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,9.231973907347173
+scene664/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,7.218657438876351
+scene665/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,2.651915995385256
+scene673/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,7.025558293764817
+scene679/request03,L1,Pick up the green cup with stripes.,PICK,sw,True,7.06915800590664
+scene683/request01,L1,Pick up the green cup with a flower pattern.,PICK,sw,True,2.52255890984958
+scene683/request02,L1,Pick up the plain white cup.,PICK,sw,True,2.7391391340852103
+scene687/request02,L1,Pick up the plain red cup.,PICK,sw,True,7.699114509268292
+scene687/request04,L1,Pick up the white cup with a flower pattern.,PICK,sw,True,2.967780510968349
+scene687/request05,L1,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,101.0140236850624
+scene689/request03,L1,Pick up the red cup with stripes.,PICK,sw,True,3.611845040346443
+scene689/request04,L1,Pick up the white cup with a bird pattern.,PICK,sw,True,139.86007249479465
+scene699/request05,L1,Pick up the white cup with stripes.,PICK,sw,True,8.731758384267183
+scene706/request01,L1,Pick up the red cup with a bird pattern.,PICK,sw,True,3.0729197968518216
+scene706/request03,L1,Pick up the white cup with stripes.,PICK,sw,True,7.979972571599313
+scene706/request04,L1,Pick up the yellow cup with a bird pattern.,PICK,sw,True,6.629756531346447
+scene707/request01,L1,Pick up the plain blue cup.,PICK,sw,True,2.5423412334324063
+scene708/request03,L1,Pick up the plain blue cup.,PICK,sw,True,3.8086083468438687
+scene708/request04,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,80.04485150310437
+scene709/request02,L1,Pick up the plain red cup.,PICK,sw,True,81.57388960235646
+scene718/request03,L1,Pick up the green cup with a leaf pattern.,PICK,sw,True,6.8400133715505715
+scene004/request01,L2,Pick up the blue cup with a flower pattern.,PICK,sw,True,3.2618968793456857
+scene004/request03,L2,Pick up the blue cup with stripes.,PICK,sw,True,5.388950616181684
+scene011/request01,L2,Pick up the black cup with a bird pattern.,PICK,sw,True,2.749282029288987
+scene016/request01,L2,Pick up the black cup with a bird pattern.,PICK,sw,True,4.3847725570810825
+scene016/request03,L2,Pick up the blue cup with a bird pattern.,PICK,sw,True,5.98305989564275
+scene016/request04,L2,Pick up the blue cup with stripes.,PICK,sw,True,98.09301854134819
+scene019/request01,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,2.6966258424238436
+scene019/request02,L2,Pick up the black cup with stripes.,PICK,sw,True,14.582812130794789
+scene024/request02,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,6.366696047685197
+scene029/request02,L2,Pick up the black cup with stripes.,PICK,sw,True,3.8040324184310093
+scene029/request04,L2,Pick up the white cup with a flower pattern.,PICK,sw,True,10.722635051831412
+scene029/request05,L2,Pick up the white cup with stripes.,PICK,sw,True,6.747728553863719
+scene030/request02,L2,Pick up the plain black cup.,PICK,sw,False,457.3624942914522
+scene030/request05,L2,Pick up the plain green cup.,PICK,sw,True,4.606865578251941
+scene044/request02,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,2.1560047716827637
+scene044/request03,L2,Pick up the plain red cup.,PICK,sw,True,95.74429896083194
+scene047/request01,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,9.131259270506927
+scene047/request02,L2,Pick up the red cup with stripes.,PICK,sw,True,4.210688562413127
+scene047/request03,L2,Pick up the white cup with a leaf pattern.,PICK,sw,True,4.018712888294342
+scene047/request04,L2,Pick up the white cup with stripes.,PICK,sw,True,6.7178722846555665
+scene064/request01,L2,Pick up the black cup with a flower pattern.,PICK,sw,True,0.895692271762845
+scene064/request02,L2,Pick up the plain black cup.,PICK,sw,True,5.400034258110193
+scene064/request05,L2,Pick up the plain green cup.,PICK,sw,False,153.53751949411796
+scene066/request02,L2,Pick up the black cup with stripes.,PICK,sw,True,3.5495102028242362
+scene066/request04,L2,Pick up the white cup with a flower pattern.,PICK,sw,True,8.681722837129662
+scene066/request05,L2,Pick up the white cup with stripes.,PICK,sw,True,3.705932781195982
+scene080/request02,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,4.1969247480595175
+scene089/request02,L2,Pick up the white cup with a bird pattern.,PICK,sw,True,3.5803166121494465
+scene090/request02,L2,Pick up the yellow cup with a bird pattern.,PICK,sw,True,3.128426569222336
+scene093/request03,L2,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,4.231889137790725
+scene095/request03,L2,Pick up the green cup with a flower pattern.,PICK,sw,True,7.7716801983728
+scene095/request04,L2,Pick up the plain green cup.,PICK,sw,True,3.1791319268015084
+scene106/request02,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,6.531330031151029
+scene114/request03,L2,Pick up the blue cup with a bird pattern.,PICK,sw,True,4.643640745029387
+scene114/request04,L2,Pick up the blue cup with stripes.,PICK,sw,True,2.7449712522820238
+scene115/request01,L2,Pick up the red cup with a bird pattern.,PICK,sw,True,3.039539016495959
+scene115/request03,L2,Pick up the yellow cup with a bird pattern.,PICK,sw,True,6.3318884222758935
+scene117/request02,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,6.539331347454624
+scene126/request02,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,7.169365260123244
+scene129/request01,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,11.44553974373765
+scene129/request02,L2,Pick up the red cup with stripes.,PICK,sw,True,3.647573214517447
+scene129/request03,L2,Pick up the white cup with a leaf pattern.,PICK,sw,True,4.40311750081133
+scene129/request04,L2,Pick up the white cup with stripes.,PICK,sw,True,5.85280337463669
+scene132/request01,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,2.7125207027085283
+scene132/request02,L2,Pick up the black cup with stripes.,PICK,sw,True,13.356752642976579
+scene133/request05,L2,Pick up the yellow cup with stripes.,PICK,sw,True,3.4395240812453185
+scene139/request05,L2,Pick up the yellow cup with stripes.,PICK,sw,True,3.755765053140201
+scene142/request02,L2,Pick up the plain black cup.,PICK,sw,True,1.9253553556472887
+scene142/request03,L2,Pick up the blue cup with a bird pattern.,PICK,sw,True,2.2873134611565895
+scene142/request04,L2,Pick up the plain blue cup.,PICK,sw,True,5.076103284497352
+scene145/request03,L2,Pick up the green cup with a flower pattern.,PICK,sw,True,9.895161221626491
+scene145/request04,L2,Pick up the plain green cup.,PICK,sw,True,4.103416638364013
+scene149/request01,L2,Pick up the blue cup with a flower pattern.,PICK,sw,True,3.248228783591605
+scene152/request02,L2,Pick up the white cup with a flower pattern.,PICK,sw,True,8.847604365333526
+scene153/request05,L2,Pick up the yellow cup with stripes.,PICK,sw,True,5.1023591615822035
+scene159/request01,L2,Pick up the black cup with a flower pattern.,PICK,sw,True,1.1899339878577346
+scene159/request02,L2,Pick up the plain black cup.,PICK,sw,True,5.384845684360571
+scene159/request05,L2,Pick up the plain green cup.,PICK,sw,True,2.68952946898236
+scene164/request01,L2,Pick up the blue cup with a flower pattern.,PICK,sw,True,2.73328122525322
+scene164/request03,L2,Pick up the blue cup with stripes.,PICK,sw,True,2.231753627462434
+scene166/request02,L2,Pick up the red cup with stripes.,PICK,sw,True,4.151229495935228
+scene166/request03,L2,Pick up the white cup with a leaf pattern.,PICK,sw,True,5.442711953492003
+scene166/request04,L2,Pick up the white cup with stripes.,PICK,sw,True,6.083094975491887
+scene173/request03,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,5.043586900279723
+scene173/request04,L2,Pick up the plain yellow cup.,PICK,sw,True,6.952299404236613
+scene175/request03,L2,Pick up the green cup with a flower pattern.,PICK,sw,True,81.51356524580689
+scene175/request04,L2,Pick up the plain green cup.,PICK,sw,True,4.469665212946757
+scene181/request04,L2,Pick up the blue cup with stripes.,PICK,sw,True,4.459310508521671
+scene185/request02,L2,Pick up the white cup with a bird pattern.,PICK,sw,True,57.01313833209766
+scene201/request02,L2,Pick up the black cup with stripes.,PICK,sw,True,5.154213413395082
+scene201/request05,L2,Pick up the white cup with stripes.,PICK,sw,True,5.762734296896655
+scene204/request02,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,12.28131582958958
+scene208/request01,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,4.126523522345859
+scene208/request02,L2,Pick up the red cup with stripes.,PICK,sw,True,3.9437955475283832
+scene208/request03,L2,Pick up the white cup with a leaf pattern.,PICK,sw,True,4.65700845383634
+scene208/request04,L2,Pick up the white cup with stripes.,PICK,sw,True,8.851653461507636
+scene212/request03,L2,Pick up the plain red cup.,PICK,sw,True,5.507154401901751
+scene216/request03,L2,Pick up the green cup with a flower pattern.,PICK,sw,True,7.4473387698101305
+scene216/request04,L2,Pick up the plain green cup.,PICK,sw,True,4.434457586070006
+scene224/request02,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,5.258245426868366
+scene225/request01,L2,Pick up the blue cup with a bird pattern.,PICK,sw,True,6.680148574604169
+scene227/request01,L2,Pick up the blue cup with a bird pattern.,PICK,sw,True,6.510141701454873
+scene239/request01,L2,Pick up the blue cup with a leaf pattern.,PICK,sw,True,5.294861929757142
+scene241/request02,L2,Pick up the white cup with a bird pattern.,PICK,sw,True,57.39034889446039
+scene243/request02,L2,Pick up the green cup with a bird pattern.,PICK,sw,True,4.975173980520736
+scene258/request02,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,2.9534344569360487
+scene265/request02,L2,Pick up the white cup with a bird pattern.,PICK,sw,True,18.180825714790213
+scene277/request01,L2,Pick up the black cup with a flower pattern.,PICK,sw,True,99.00891284141484
+scene277/request02,L2,Pick up the plain black cup.,PICK,sw,True,7.768410524472851
+scene277/request05,L2,Pick up the plain green cup.,PICK,sw,True,3.322732715027592
+scene300/request03,L2,Pick up the white cup with a bird pattern.,PICK,sw,True,3.0144766865830626
+scene303/request04,L2,Pick up the red cup with a bird pattern.,PICK,sw,True,6.78732361578881
+scene303/request05,L2,Pick up the plain red cup.,PICK,sw,True,4.602054259807375
+scene312/request01,L2,Pick up the black cup with a bird pattern.,PICK,sw,True,4.794804487641529
+scene312/request02,L2,Pick up the plain black cup.,PICK,sw,False,97.32119418589902
+scene312/request04,L2,Pick up the plain blue cup.,PICK,sw,False,188.91103984236034
+scene316/request01,L2,Pick up the black cup with a bird pattern.,PICK,sw,True,4.818812237492568
+scene316/request02,L2,Pick up the plain black cup.,PICK,sw,False,97.32536447386231
+scene316/request04,L2,Pick up the plain blue cup.,PICK,sw,False,188.81930037958733
+scene320/request02,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,12.013442299824101
+scene323/request01,L2,Pick up the red cup with a bird pattern.,PICK,sw,True,2.8898290996342584
+scene328/request03,L2,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,4.4527264909503375
+scene332/request02,L2,Pick up the plain black cup.,PICK,sw,True,1.500857718000013
+scene332/request04,L2,Pick up the plain blue cup.,PICK,sw,False,219.96270309003248
+scene337/request01,L2,Pick up the blue cup with a leaf pattern.,PICK,sw,True,1.9283442352061506
+scene340/request02,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,4.256724792981258
+scene356/request05,L2,Pick up the yellow cup with stripes.,PICK,sw,True,5.232073712486355
+scene360/request02,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,5.5330131493436
+scene366/request02,L2,Pick up the red cup with a leaf pattern.,PICK,sw,False,74.51723655136956
+scene370/request03,L2,Pick up the green cup with a flower pattern.,PICK,sw,True,7.882019232080418
+scene370/request04,L2,Pick up the plain green cup.,PICK,sw,True,3.33153549606808
+scene387/request02,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,6.422432791862233
+scene389/request01,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,3.228463244027668
+scene392/request03,L2,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,2.9972131719704502
+scene396/request01,L2,Pick up the blue cup with a flower pattern.,PICK,sw,True,3.291962209524938
+scene396/request03,L2,Pick up the blue cup with stripes.,PICK,sw,True,5.483455330968811
+scene398/request01,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,2.990251184319081
+scene398/request05,L2,Pick up the white cup with a leaf pattern.,PICK,sw,True,6.023912033930531
+scene400/request04,L2,Pick up the blue cup with stripes.,PICK,sw,True,3.982016870751157
+scene404/request02,L2,Pick up the black cup with stripes.,PICK,sw,True,2.930769829764125
+scene404/request05,L2,Pick up the white cup with stripes.,PICK,sw,True,7.634437776388868
+scene409/request01,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,3.048519749414147
+scene409/request05,L2,Pick up the white cup with a leaf pattern.,PICK,sw,True,7.610482617124436
+scene423/request03,L2,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,2.6884361791730105
+scene430/request02,L2,Pick up the white cup with a flower pattern.,PICK,sw,True,2.932350131447042
+scene431/request03,L2,Pick up the white cup with a bird pattern.,PICK,sw,True,3.0263411529485347
+scene433/request03,L2,Pick up the green cup with a flower pattern.,PICK,sw,True,81.88500957156963
+scene433/request04,L2,Pick up the plain green cup.,PICK,sw,True,4.314854458809942
+scene435/request02,L2,Pick up the white cup with a flower pattern.,PICK,sw,True,2.0730324206469186
+scene442/request02,L2,Pick up the plain black cup.,PICK,sw,False,273.4804107450128
+scene442/request04,L2,Pick up the plain blue cup.,PICK,sw,False,219.89420395403639
+scene449/request03,L2,Pick up the plain red cup.,PICK,sw,True,5.271884983729682
+scene453/request03,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,5.055520316297059
+scene453/request04,L2,Pick up the plain yellow cup.,PICK,sw,True,6.82773857026067
+scene455/request05,L2,Pick up the yellow cup with stripes.,PICK,sw,True,5.162919307957948
+scene466/request02,L2,Pick up the green cup with a bird pattern.,PICK,sw,True,5.931707155912318
+scene468/request02,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,2.555504959927782
+scene472/request02,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,2.711814697225523
+scene477/request02,L2,Pick up the yellow cup with a bird pattern.,PICK,sw,True,2.0023972376891743
+scene478/request02,L2,Pick up the yellow cup with a bird pattern.,PICK,sw,True,3.1435787493900884
+scene481/request02,L2,Pick up the white cup with a flower pattern.,PICK,sw,True,13.117680216748914
+scene482/request03,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,5.457558377235103
+scene482/request04,L2,Pick up the plain yellow cup.,PICK,sw,True,7.598514692993794
+scene488/request02,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,2.3808949307876226
+scene489/request01,L2,Pick up the black cup with a flower pattern.,PICK,sw,True,2.4662552261639297
+scene489/request02,L2,Pick up the black cup with stripes.,PICK,sw,True,2.7548914777466655
+scene489/request04,L2,Pick up the white cup with a flower pattern.,PICK,sw,True,12.225895366810125
+scene489/request05,L2,Pick up the white cup with stripes.,PICK,sw,True,6.751480978204136
+scene520/request01,L2,Pick up the blue cup with a leaf pattern.,PICK,sw,True,2.584408132836648
+scene527/request02,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,4.370334910185109
+scene532/request04,L2,Pick up the red cup with a bird pattern.,PICK,sw,True,6.480207589160214
+scene532/request05,L2,Pick up the plain red cup.,PICK,sw,True,4.661933735905809
+scene536/request02,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,6.103155409678577
+scene537/request01,L2,Pick up the black cup with a bird pattern.,PICK,sw,True,3.025733182936773
+scene538/request02,L2,Pick up the plain blue cup.,PICK,sw,True,4.977522750750677
+scene538/request05,L2,Pick up the plain red cup.,PICK,sw,False,184.6662099261398
+scene550/request03,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,4.720510844243449
+scene550/request04,L2,Pick up the plain yellow cup.,PICK,sw,True,7.933178626306949
+scene551/request03,L2,Pick up the plain red cup.,PICK,sw,True,4.947569927449338
+scene559/request01,L2,Pick up the blue cup with a flower pattern.,PICK,sw,True,3.134454774781793
+scene559/request03,L2,Pick up the blue cup with stripes.,PICK,sw,True,1.8209740750505732
+scene563/request02,L2,Pick up the white cup with a bird pattern.,PICK,sw,True,18.072772330734725
+scene565/request01,L2,Pick up the red cup with a bird pattern.,PICK,sw,True,3.7191232005463792
+scene568/request02,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,12.12525903571637
+scene570/request02,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,12.107997935851055
+scene572/request02,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,6.739653252750892
+scene579/request02,L2,Pick up the red cup with stripes.,PICK,sw,True,4.8363536758093
+scene579/request03,L2,Pick up the white cup with a leaf pattern.,PICK,sw,True,5.519660812188256
+scene579/request04,L2,Pick up the white cup with stripes.,PICK,sw,True,9.110877370366069
+scene585/request05,L2,Pick up the white cup with a leaf pattern.,PICK,sw,True,5.790553035320427
+scene591/request01,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,1.3895394037193642
+scene595/request01,L2,Pick up the red cup with a bird pattern.,PICK,sw,True,2.730934117734486
+scene595/request03,L2,Pick up the yellow cup with a bird pattern.,PICK,sw,True,5.996703070642902
+scene599/request01,L2,Pick up the black cup with a flower pattern.,PICK,sw,True,98.8741876174938
+scene599/request02,L2,Pick up the plain black cup.,PICK,sw,True,6.735722688041153
+scene599/request05,L2,Pick up the plain green cup.,PICK,sw,True,5.825070879954985
+scene600/request03,L2,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,4.185748857389882
+scene608/request02,L2,Pick up the plain black cup.,PICK,sw,True,2.042444127347955
+scene608/request03,L2,Pick up the blue cup with a bird pattern.,PICK,sw,True,12.340921835645142
+scene608/request04,L2,Pick up the plain blue cup.,PICK,sw,True,4.494852688610519
+scene616/request01,L2,Pick up the black cup with a flower pattern.,PICK,sw,True,2.065869830063636
+scene616/request02,L2,Pick up the black cup with stripes.,PICK,sw,True,2.906598061190151
+scene616/request04,L2,Pick up the white cup with a flower pattern.,PICK,sw,True,9.94833072463058
+scene616/request05,L2,Pick up the white cup with stripes.,PICK,sw,True,25.27688915935405
+scene620/request05,L2,Pick up the yellow cup with stripes.,PICK,sw,True,3.667029137185543
+scene623/request01,L2,Pick up the blue cup with a flower pattern.,PICK,sw,True,3.4405172744882946
+scene639/request02,L2,Pick up the plain black cup.,PICK,sw,False,457.66542797162833
+scene639/request05,L2,Pick up the plain green cup.,PICK,sw,True,6.573201757096149
+scene649/request03,L2,Pick up the blue cup with a bird pattern.,PICK,sw,True,4.392135412208806
+scene649/request04,L2,Pick up the blue cup with stripes.,PICK,sw,True,2.8596798665947807
+scene652/request03,L2,Pick up the plain red cup.,PICK,sw,True,5.50963239033731
+scene656/request01,L2,Pick up the blue cup with a leaf pattern.,PICK,sw,True,5.5990970844465275
+scene658/request02,L2,Pick up the yellow cup with a bird pattern.,PICK,sw,True,3.1159735668120487
+scene664/request03,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,4.934160593474787
+scene664/request04,L2,Pick up the plain yellow cup.,PICK,sw,True,5.787584654512761
+scene665/request02,L2,Pick up the plain blue cup.,PICK,sw,True,10.323422998013294
+scene665/request05,L2,Pick up the plain red cup.,PICK,sw,False,184.51126363635203
+scene673/request01,L2,Pick up the blue cup with a bird pattern.,PICK,sw,True,3.4469457726505968
+scene673/request04,L2,Pick up the red cup with a bird pattern.,PICK,sw,True,2.9902399732374114
+scene679/request01,L2,Pick up the blue cup with a bird pattern.,PICK,sw,True,2.91944246790013
+scene679/request04,L2,Pick up the red cup with a bird pattern.,PICK,sw,True,3.020510101718325
+scene683/request03,L2,Pick up the yellow cup with a flower pattern.,PICK,sw,True,5.2253119629092595
+scene683/request04,L2,Pick up the plain yellow cup.,PICK,sw,True,7.400786013560402
+scene689/request05,L2,Pick up the white cup with a leaf pattern.,PICK,sw,True,3.4502858083384584
+scene695/request01,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,4.111152841473987
+scene695/request02,L2,Pick up the red cup with stripes.,PICK,sw,True,4.027952702250328
+scene695/request03,L2,Pick up the white cup with a leaf pattern.,PICK,sw,True,5.973354738247993
+scene695/request04,L2,Pick up the white cup with stripes.,PICK,sw,True,8.12585699006111
+scene699/request01,L2,Pick up the black cup with a bird pattern.,PICK,sw,True,3.7531517733878346
+scene699/request03,L2,Pick up the blue cup with a bird pattern.,PICK,sw,True,5.8833120233411105
+scene699/request04,L2,Pick up the blue cup with stripes.,PICK,sw,True,13.740624939716211
+scene706/request02,L2,Pick up the white cup with a bird pattern.,PICK,sw,True,5.428475833784078
+scene707/request02,L2,Pick up the red cup with a leaf pattern.,PICK,sw,True,5.351297191061292
+scene707/request03,L2,Pick up the plain red cup.,PICK,sw,True,14.629473668115464
+scene709/request03,L2,Pick up the yellow cup with a leaf pattern.,PICK,sw,True,4.53525482928676
+scene718/request02,L2,Pick up the black cup with a leaf pattern.,PICK,sw,True,5.127036832239641
+scene001/request02,L3,Pick up the white cup with a flower pattern.,PICK,sw,True,
+scene019/request05,L3,Pick up the white cup with a leaf pattern.,PICK,sw,True,
+scene022/request02,L3,Pick up the green cup with a flower pattern.,PICK,sw,True,
+scene030/request04,L3,Pick up the green cup with a bird pattern.,PICK,sw,True,
+scene051/request01,L3,Pick up the black cup with a leaf pattern.,PICK,sw,False,
+scene064/request04,L3,Pick up the green cup with a bird pattern.,PICK,sw,True,
+scene093/request01,L3,Pick up the red cup with a leaf pattern.,PICK,sw,True,
+scene114/request01,L3,Pick up the black cup with a bird pattern.,PICK,sw,False,
+scene132/request05,L3,Pick up the white cup with a leaf pattern.,PICK,sw,True,
+scene133/request04,L3,Pick up the yellow cup with a leaf pattern.,PICK,sw,False,
+scene142/request01,L3,Pick up the black cup with a bird pattern.,PICK,sw,True,
+scene153/request03,L3,Pick up the yellow cup with a flower pattern.,PICK,sw,False,
+scene159/request04,L3,Pick up the green cup with a bird pattern.,PICK,sw,True,
+scene162/request01,L3,Pick up the black cup with a leaf pattern.,PICK,sw,False,
+scene164/request02,L3,Pick up the blue cup with a leaf pattern.,PICK,sw,True,
+scene181/request02,L3,Pick up the black cup with a leaf pattern.,PICK,sw,False,
+scene196/request02,L3,Pick up the green cup with a flower pattern.,PICK,sw,True,
+scene207/request02,L3,Pick up the green cup with a bird pattern.,PICK,sw,True,
+scene236/request01,L3,Pick up the red cup with a bird pattern.,PICK,sw,True,
+scene236/request03,L3,Pick up the white cup with a bird pattern.,PICK,sw,True,
+scene300/request01,L3,Pick up the red cup with a bird pattern.,PICK,sw,True,
+scene300/request04,L3,Pick up the white cup with a flower pattern.,PICK,sw,False,
+scene320/request01,L3,Pick up the black cup with a flower pattern.,PICK,sw,False,
+scene323/request03,L3,Pick up the yellow cup with a bird pattern.,PICK,sw,True,
+scene340/request01,L3,Pick up the black cup with a flower pattern.,PICK,sw,False,
+scene356/request03,L3,Pick up the yellow cup with a flower pattern.,PICK,sw,False,
+scene400/request02,L3,Pick up the black cup with a leaf pattern.,PICK,sw,False,
+scene431/request01,L3,Pick up the red cup with a bird pattern.,PICK,sw,True,
+scene431/request04,L3,Pick up the white cup with a flower pattern.,PICK,sw,False,
+scene449/request02,L3,Pick up the red cup with a leaf pattern.,PICK,sw,True,
+scene455/request04,L3,Pick up the yellow cup with a leaf pattern.,PICK,sw,False,
+scene528/request02,L3,Pick up the green cup with a bird pattern.,PICK,sw,True,
+scene538/request04,L3,Pick up the red cup with a bird pattern.,PICK,sw,True,
+scene547/request02,L3,Pick up the white cup with a flower pattern.,PICK,sw,False,
+scene559/request02,L3,Pick up the blue cup with a leaf pattern.,PICK,sw,True,
+scene565/request03,L3,Pick up the yellow cup with a bird pattern.,PICK,sw,True,
+scene570/request01,L3,Pick up the black cup with a flower pattern.,PICK,sw,False,
+scene575/request02,L3,Pick up the white cup with a flower pattern.,PICK,sw,False,
+scene606/request01,L3,Pick up the red cup with a bird pattern.,PICK,sw,True,
+scene606/request03,L3,Pick up the white cup with a bird pattern.,PICK,sw,False,
+scene608/request01,L3,Pick up the black cup with a bird pattern.,PICK,sw,True,
+scene633/request02,L3,Pick up the white cup with a flower pattern.,PICK,sw,True,
+scene634/request02,L3,Pick up the blue cup with a leaf pattern.,PICK,sw,True,
+scene639/request04,L3,Pick up the green cup with a bird pattern.,PICK,sw,True,
+scene649/request01,L3,Pick up the black cup with a bird pattern.,PICK,sw,False,
+scene652/request02,L3,Pick up the red cup with a leaf pattern.,PICK,sw,True,
+scene665/request04,L3,Pick up the red cup with a bird pattern.,PICK,sw,True,
+scene708/request02,L3,Pick up the blue cup with a leaf pattern.,PICK,sw,True,
+scene709/request01,L3,Pick up the red cup with a leaf pattern.,PICK,sw,True,
+scene718/request01,L3,Pick up the black cup with a flower pattern.,PICK,sw,False,

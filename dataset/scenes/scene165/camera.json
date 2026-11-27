@@ -1,0 +1,210 @@
+{
+  "sw": {
+    "K": [
+      [
+        561.7407311782498,
+        0.0,
+        255.5
+      ],
+      [
+        0.0,
+        561.7407311782498,
+        255.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "camera_to_world": [
+      [
+        0.7071067811865476,
+        -0.27225678987942603,
+        0.6525919401621123,
+        -0.02
+      ],
+      [
+        -0.7071067811865476,
+        -0.27225678987942603,
+        0.6525919401621123,
+        -0.5
+      ],
+      [
+        0.0,
+        -0.9229043724726306,
+        -0.38502924469564626,
+        0.36
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width": 512,
+    "height": 512,
+    "depth_unit": "metre",
+    "depth_definition": "optical camera Z, not Euclidean range",
+    "camera_convention": "OpenCV: x right, y down, z forward; integer pixel centres",
+    "depth_storage": "float32 TIFF, exact original values; no integer quantization",
+    "depth_preview": "display only, fixed 0..4 metre grayscale; never use for geometry"
+  },
+  "se": {
+    "K": [
+      [
+        561.7407311782498,
+        0.0,
+        255.5
+      ],
+      [
+        0.0,
+        561.7407311782498,
+        255.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "camera_to_world": [
+      [
+        0.7071067811865476,
+        0.27225678987942603,
+        -0.6525919401621123,
+        0.98
+      ],
+      [
+        0.7071067811865476,
+        -0.27225678987942603,
+        0.6525919401621123,
+        -0.5
+      ],
+      [
+        -0.0,
+        -0.9229043724726306,
+        -0.38502924469564626,
+        0.36
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width": 512,
+    "height": 512,
+    "depth_unit": "metre",
+    "depth_definition": "optical camera Z, not Euclidean range",
+    "camera_convention": "OpenCV: x right, y down, z forward; integer pixel centres",
+    "depth_storage": "float32 TIFF, exact original values; no integer quantization",
+    "depth_preview": "display only, fixed 0..4 metre grayscale; never use for geometry"
+  },
+  "ne": {
+    "K": [
+      [
+        561.7407311782498,
+        0.0,
+        255.5
+      ],
+      [
+        0.0,
+        561.7407311782498,
+        255.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "camera_to_world": [
+      [
+        -0.7071067811865476,
+        0.27225678987942603,
+        -0.6525919401621123,
+        0.98
+      ],
+      [
+        0.7071067811865476,
+        0.27225678987942603,
+        -0.6525919401621123,
+        0.5
+      ],
+      [
+        0.0,
+        -0.9229043724726306,
+        -0.38502924469564626,
+        0.36
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width": 512,
+    "height": 512,
+    "depth_unit": "metre",
+    "depth_definition": "optical camera Z, not Euclidean range",
+    "camera_convention": "OpenCV: x right, y down, z forward; integer pixel centres",
+    "depth_storage": "float32 TIFF, exact original values; no integer quantization",
+    "depth_preview": "display only, fixed 0..4 metre grayscale; never use for geometry"
+  },
+  "nw": {
+    "K": [
+      [
+        561.7407311782498,
+        0.0,
+        255.5
+      ],
+      [
+        0.0,
+        561.7407311782498,
+        255.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "camera_to_world": [
+      [
+        -0.7071067811865476,
+        -0.27225678987942603,
+        0.6525919401621123,
+        -0.02
+      ],
+      [
+        -0.7071067811865476,
+        0.27225678987942603,
+        -0.6525919401621123,
+        0.5
+      ],
+      [
+        0.0,
+        -0.9229043724726306,
+        -0.38502924469564626,
+        0.36
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "width": 512,
+    "height": 512,
+    "depth_unit": "metre",
+    "depth_definition": "optical camera Z, not Euclidean range",
+    "camera_convention": "OpenCV: x right, y down, z forward; integer pixel centres",
+    "depth_storage": "float32 TIFF, exact original values; no integer quantization",
+    "depth_preview": "display only, fixed 0..4 metre grayscale; never use for geometry"
+  }
+}

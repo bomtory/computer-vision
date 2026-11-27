@@ -1,0 +1,2044 @@
+{
+  "schema": "cafe_three_level_v10",
+  "level": "L3",
+  "counts": {
+    "train": 106,
+    "val": 50,
+    "test": 0
+  },
+  "splits": {
+    "train": [
+      {
+        "sample_id": "scene005/request02",
+        "scene_id": "scene005",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene005",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene007/request02",
+        "scene_id": "scene007",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene007",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene007/request04",
+        "scene_id": "scene007",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene007",
+        "request": {
+          "text": "Pick up the yellow cup with a bird pattern.",
+          "color": "yellow",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene026/request01",
+        "scene_id": "scene026",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene026",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene035/request01",
+        "scene_id": "scene035",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene035",
+        "request": {
+          "text": "Pick up the blue cup with a flower pattern.",
+          "color": "blue",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene053/request02",
+        "scene_id": "scene053",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene053",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene055/request02",
+        "scene_id": "scene055",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene055",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene055/request05",
+        "scene_id": "scene055",
+        "request_id": "request05",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene055",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene070/request01",
+        "scene_id": "scene070",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene070",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene074/request04",
+        "scene_id": "scene074",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene074",
+        "request": {
+          "text": "Pick up the yellow cup with a leaf pattern.",
+          "color": "yellow",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene078/request01",
+        "scene_id": "scene078",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene078",
+        "request": {
+          "text": "Pick up the white cup with a leaf pattern.",
+          "color": "white",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene097/request02",
+        "scene_id": "scene097",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene097",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene112/request01",
+        "scene_id": "scene112",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene112",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene122/request02",
+        "scene_id": "scene122",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene122",
+        "request": {
+          "text": "Pick up the green cup with a flower pattern.",
+          "color": "green",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene128/request01",
+        "scene_id": "scene128",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene128",
+        "request": {
+          "text": "Pick up the blue cup with a flower pattern.",
+          "color": "blue",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene128/request03",
+        "scene_id": "scene128",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene128",
+        "request": {
+          "text": "Pick up the red cup with a flower pattern.",
+          "color": "red",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene137/request02",
+        "scene_id": "scene137",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene137",
+        "request": {
+          "text": "Pick up the green cup with a flower pattern.",
+          "color": "green",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene155/request02",
+        "scene_id": "scene155",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene155",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene165/request03",
+        "scene_id": "scene165",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene165",
+        "request": {
+          "text": "Pick up the white cup with a bird pattern.",
+          "color": "white",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene176/request02",
+        "scene_id": "scene176",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene176",
+        "request": {
+          "text": "Pick up the blue cup with a bird pattern.",
+          "color": "blue",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene183/request02",
+        "scene_id": "scene183",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene183",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene183/request04",
+        "scene_id": "scene183",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene183",
+        "request": {
+          "text": "Pick up the yellow cup with a bird pattern.",
+          "color": "yellow",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene184/request02",
+        "scene_id": "scene184",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene184",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene206/request01",
+        "scene_id": "scene206",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene206",
+        "request": {
+          "text": "Pick up the green cup with a flower pattern.",
+          "color": "green",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene221/request01",
+        "scene_id": "scene221",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene221",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene235/request03",
+        "scene_id": "scene235",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene235",
+        "request": {
+          "text": "Pick up the red cup with a bird pattern.",
+          "color": "red",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene235/request04",
+        "scene_id": "scene235",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene235",
+        "request": {
+          "text": "Pick up the red cup with a leaf pattern.",
+          "color": "red",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene249/request01",
+        "scene_id": "scene249",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene249",
+        "request": {
+          "text": "Pick up the blue cup with a flower pattern.",
+          "color": "blue",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene282/request01",
+        "scene_id": "scene282",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene282",
+        "request": {
+          "text": "Pick up the blue cup with a bird pattern.",
+          "color": "blue",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene286/request02",
+        "scene_id": "scene286",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene286",
+        "request": {
+          "text": "Pick up the red cup with a leaf pattern.",
+          "color": "red",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene293/request01",
+        "scene_id": "scene293",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene293",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene308/request02",
+        "scene_id": "scene308",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene308",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene308/request05",
+        "scene_id": "scene308",
+        "request_id": "request05",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene308",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene321/request04",
+        "scene_id": "scene321",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene321",
+        "request": {
+          "text": "Pick up the yellow cup with a leaf pattern.",
+          "color": "yellow",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene341/request02",
+        "scene_id": "scene341",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene341",
+        "request": {
+          "text": "Pick up the blue cup with a leaf pattern.",
+          "color": "blue",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene341/request04",
+        "scene_id": "scene341",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene341",
+        "request": {
+          "text": "Pick up the yellow cup with a leaf pattern.",
+          "color": "yellow",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene342/request01",
+        "scene_id": "scene342",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene342",
+        "request": {
+          "text": "Pick up the white cup with a leaf pattern.",
+          "color": "white",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene344/request01",
+        "scene_id": "scene344",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene344",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene357/request04",
+        "scene_id": "scene357",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene357",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene364/request01",
+        "scene_id": "scene364",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene364",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene367/request02",
+        "scene_id": "scene367",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene367",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene367/request04",
+        "scene_id": "scene367",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene367",
+        "request": {
+          "text": "Pick up the yellow cup with a bird pattern.",
+          "color": "yellow",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene368/request01",
+        "scene_id": "scene368",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene368",
+        "request": {
+          "text": "Pick up the red cup with a flower pattern.",
+          "color": "red",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene372/request02",
+        "scene_id": "scene372",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene372",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene375/request02",
+        "scene_id": "scene375",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene375",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene375/request05",
+        "scene_id": "scene375",
+        "request_id": "request05",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene375",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene379/request02",
+        "scene_id": "scene379",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene379",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene386/request01",
+        "scene_id": "scene386",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene386",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene390/request01",
+        "scene_id": "scene390",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene390",
+        "request": {
+          "text": "Pick up the black cup with a bird pattern.",
+          "color": "black",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene393/request03",
+        "scene_id": "scene393",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene393",
+        "request": {
+          "text": "Pick up the green cup with a leaf pattern.",
+          "color": "green",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene408/request02",
+        "scene_id": "scene408",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene408",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene408/request05",
+        "scene_id": "scene408",
+        "request_id": "request05",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene408",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene410/request03",
+        "scene_id": "scene410",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene410",
+        "request": {
+          "text": "Pick up the green cup with a leaf pattern.",
+          "color": "green",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene414/request01",
+        "scene_id": "scene414",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene414",
+        "request": {
+          "text": "Pick up the black cup with a bird pattern.",
+          "color": "black",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene436/request01",
+        "scene_id": "scene436",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene436",
+        "request": {
+          "text": "Pick up the blue cup with a flower pattern.",
+          "color": "blue",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene436/request03",
+        "scene_id": "scene436",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene436",
+        "request": {
+          "text": "Pick up the red cup with a flower pattern.",
+          "color": "red",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene437/request02",
+        "scene_id": "scene437",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene437",
+        "request": {
+          "text": "Pick up the blue cup with a leaf pattern.",
+          "color": "blue",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene437/request04",
+        "scene_id": "scene437",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene437",
+        "request": {
+          "text": "Pick up the yellow cup with a leaf pattern.",
+          "color": "yellow",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene441/request01",
+        "scene_id": "scene441",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene441",
+        "request": {
+          "text": "Pick up the green cup with a flower pattern.",
+          "color": "green",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene444/request01",
+        "scene_id": "scene444",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene444",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene446/request02",
+        "scene_id": "scene446",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene446",
+        "request": {
+          "text": "Pick up the red cup with a leaf pattern.",
+          "color": "red",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene447/request02",
+        "scene_id": "scene447",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene447",
+        "request": {
+          "text": "Pick up the blue cup with a leaf pattern.",
+          "color": "blue",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene447/request04",
+        "scene_id": "scene447",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene447",
+        "request": {
+          "text": "Pick up the yellow cup with a leaf pattern.",
+          "color": "yellow",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene451/request03",
+        "scene_id": "scene451",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene451",
+        "request": {
+          "text": "Pick up the red cup with a bird pattern.",
+          "color": "red",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene451/request04",
+        "scene_id": "scene451",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene451",
+        "request": {
+          "text": "Pick up the red cup with a leaf pattern.",
+          "color": "red",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene456/request02",
+        "scene_id": "scene456",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene456",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene458/request01",
+        "scene_id": "scene458",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene458",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene460/request02",
+        "scene_id": "scene460",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene460",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene460/request03",
+        "scene_id": "scene460",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene460",
+        "request": {
+          "text": "Pick up the green cup with a leaf pattern.",
+          "color": "green",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene479/request04",
+        "scene_id": "scene479",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene479",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene484/request01",
+        "scene_id": "scene484",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene484",
+        "request": {
+          "text": "Pick up the blue cup with a bird pattern.",
+          "color": "blue",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene485/request01",
+        "scene_id": "scene485",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene485",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene491/request03",
+        "scene_id": "scene491",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene491",
+        "request": {
+          "text": "Pick up the green cup with a leaf pattern.",
+          "color": "green",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene494/request02",
+        "scene_id": "scene494",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene494",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene496/request02",
+        "scene_id": "scene496",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene496",
+        "request": {
+          "text": "Pick up the red cup with a flower pattern.",
+          "color": "red",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene516/request03",
+        "scene_id": "scene516",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene516",
+        "request": {
+          "text": "Pick up the yellow cup with a leaf pattern.",
+          "color": "yellow",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene531/request01",
+        "scene_id": "scene531",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene531",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene543/request03",
+        "scene_id": "scene543",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene543",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene545/request03",
+        "scene_id": "scene545",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene545",
+        "request": {
+          "text": "Pick up the white cup with a bird pattern.",
+          "color": "white",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene549/request02",
+        "scene_id": "scene549",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene549",
+        "request": {
+          "text": "Pick up the blue cup with a bird pattern.",
+          "color": "blue",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene574/request03",
+        "scene_id": "scene574",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene574",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene577/request03",
+        "scene_id": "scene577",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene577",
+        "request": {
+          "text": "Pick up the green cup with a leaf pattern.",
+          "color": "green",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene580/request03",
+        "scene_id": "scene580",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene580",
+        "request": {
+          "text": "Pick up the green cup with a leaf pattern.",
+          "color": "green",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene581/request02",
+        "scene_id": "scene581",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene581",
+        "request": {
+          "text": "Pick up the yellow cup with a bird pattern.",
+          "color": "yellow",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene586/request02",
+        "scene_id": "scene586",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene586",
+        "request": {
+          "text": "Pick up the yellow cup with a bird pattern.",
+          "color": "yellow",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene587/request03",
+        "scene_id": "scene587",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene587",
+        "request": {
+          "text": "Pick up the green cup with a leaf pattern.",
+          "color": "green",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene592/request02",
+        "scene_id": "scene592",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene592",
+        "request": {
+          "text": "Pick up the blue cup with a leaf pattern.",
+          "color": "blue",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene592/request04",
+        "scene_id": "scene592",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene592",
+        "request": {
+          "text": "Pick up the yellow cup with a leaf pattern.",
+          "color": "yellow",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene593/request03",
+        "scene_id": "scene593",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene593",
+        "request": {
+          "text": "Pick up the green cup with a leaf pattern.",
+          "color": "green",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene598/request03",
+        "scene_id": "scene598",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene598",
+        "request": {
+          "text": "Pick up the green cup with a leaf pattern.",
+          "color": "green",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene611/request01",
+        "scene_id": "scene611",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene611",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene628/request01",
+        "scene_id": "scene628",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene628",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene642/request02",
+        "scene_id": "scene642",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene642",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene642/request03",
+        "scene_id": "scene642",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene642",
+        "request": {
+          "text": "Pick up the green cup with a leaf pattern.",
+          "color": "green",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene650/request02",
+        "scene_id": "scene650",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene650",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene674/request01",
+        "scene_id": "scene674",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene674",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene688/request03",
+        "scene_id": "scene688",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene688",
+        "request": {
+          "text": "Pick up the yellow cup with a leaf pattern.",
+          "color": "yellow",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene694/request01",
+        "scene_id": "scene694",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene694",
+        "request": {
+          "text": "Pick up the red cup with a flower pattern.",
+          "color": "red",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene705/request02",
+        "scene_id": "scene705",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene705",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene705/request04",
+        "scene_id": "scene705",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene705",
+        "request": {
+          "text": "Pick up the yellow cup with a bird pattern.",
+          "color": "yellow",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene711/request01",
+        "scene_id": "scene711",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene711",
+        "request": {
+          "text": "Pick up the blue cup with a flower pattern.",
+          "color": "blue",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene711/request03",
+        "scene_id": "scene711",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene711",
+        "request": {
+          "text": "Pick up the red cup with a flower pattern.",
+          "color": "red",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene712/request02",
+        "scene_id": "scene712",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene712",
+        "request": {
+          "text": "Pick up the red cup with a flower pattern.",
+          "color": "red",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene715/request01",
+        "scene_id": "scene715",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene715",
+        "request": {
+          "text": "Pick up the blue cup with a flower pattern.",
+          "color": "blue",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene715/request03",
+        "scene_id": "scene715",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene715",
+        "request": {
+          "text": "Pick up the red cup with a flower pattern.",
+          "color": "red",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene717/request01",
+        "scene_id": "scene717",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "train",
+        "scene_path": "scenes/scene717",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      }
+    ],
+    "val": [
+      {
+        "sample_id": "scene001/request02",
+        "scene_id": "scene001",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene001",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene019/request05",
+        "scene_id": "scene019",
+        "request_id": "request05",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene019",
+        "request": {
+          "text": "Pick up the white cup with a leaf pattern.",
+          "color": "white",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene022/request02",
+        "scene_id": "scene022",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene022",
+        "request": {
+          "text": "Pick up the green cup with a flower pattern.",
+          "color": "green",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene030/request04",
+        "scene_id": "scene030",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene030",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene051/request01",
+        "scene_id": "scene051",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene051",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene064/request04",
+        "scene_id": "scene064",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene064",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene093/request01",
+        "scene_id": "scene093",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene093",
+        "request": {
+          "text": "Pick up the red cup with a leaf pattern.",
+          "color": "red",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene114/request01",
+        "scene_id": "scene114",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene114",
+        "request": {
+          "text": "Pick up the black cup with a bird pattern.",
+          "color": "black",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene132/request05",
+        "scene_id": "scene132",
+        "request_id": "request05",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene132",
+        "request": {
+          "text": "Pick up the white cup with a leaf pattern.",
+          "color": "white",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene133/request04",
+        "scene_id": "scene133",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene133",
+        "request": {
+          "text": "Pick up the yellow cup with a leaf pattern.",
+          "color": "yellow",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene142/request01",
+        "scene_id": "scene142",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene142",
+        "request": {
+          "text": "Pick up the black cup with a bird pattern.",
+          "color": "black",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene153/request03",
+        "scene_id": "scene153",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene153",
+        "request": {
+          "text": "Pick up the yellow cup with a flower pattern.",
+          "color": "yellow",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene159/request04",
+        "scene_id": "scene159",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene159",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene162/request01",
+        "scene_id": "scene162",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene162",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene164/request02",
+        "scene_id": "scene164",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene164",
+        "request": {
+          "text": "Pick up the blue cup with a leaf pattern.",
+          "color": "blue",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene181/request02",
+        "scene_id": "scene181",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene181",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene196/request02",
+        "scene_id": "scene196",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene196",
+        "request": {
+          "text": "Pick up the green cup with a flower pattern.",
+          "color": "green",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene207/request02",
+        "scene_id": "scene207",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene207",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene236/request01",
+        "scene_id": "scene236",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene236",
+        "request": {
+          "text": "Pick up the red cup with a bird pattern.",
+          "color": "red",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene236/request03",
+        "scene_id": "scene236",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene236",
+        "request": {
+          "text": "Pick up the white cup with a bird pattern.",
+          "color": "white",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene300/request01",
+        "scene_id": "scene300",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene300",
+        "request": {
+          "text": "Pick up the red cup with a bird pattern.",
+          "color": "red",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene300/request04",
+        "scene_id": "scene300",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene300",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene320/request01",
+        "scene_id": "scene320",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene320",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene323/request03",
+        "scene_id": "scene323",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene323",
+        "request": {
+          "text": "Pick up the yellow cup with a bird pattern.",
+          "color": "yellow",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene340/request01",
+        "scene_id": "scene340",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene340",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene356/request03",
+        "scene_id": "scene356",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene356",
+        "request": {
+          "text": "Pick up the yellow cup with a flower pattern.",
+          "color": "yellow",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene400/request02",
+        "scene_id": "scene400",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene400",
+        "request": {
+          "text": "Pick up the black cup with a leaf pattern.",
+          "color": "black",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene431/request01",
+        "scene_id": "scene431",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene431",
+        "request": {
+          "text": "Pick up the red cup with a bird pattern.",
+          "color": "red",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene431/request04",
+        "scene_id": "scene431",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene431",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene449/request02",
+        "scene_id": "scene449",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene449",
+        "request": {
+          "text": "Pick up the red cup with a leaf pattern.",
+          "color": "red",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene455/request04",
+        "scene_id": "scene455",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene455",
+        "request": {
+          "text": "Pick up the yellow cup with a leaf pattern.",
+          "color": "yellow",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene528/request02",
+        "scene_id": "scene528",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene528",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene538/request04",
+        "scene_id": "scene538",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene538",
+        "request": {
+          "text": "Pick up the red cup with a bird pattern.",
+          "color": "red",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene547/request02",
+        "scene_id": "scene547",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene547",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene559/request02",
+        "scene_id": "scene559",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene559",
+        "request": {
+          "text": "Pick up the blue cup with a leaf pattern.",
+          "color": "blue",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene565/request03",
+        "scene_id": "scene565",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene565",
+        "request": {
+          "text": "Pick up the yellow cup with a bird pattern.",
+          "color": "yellow",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene570/request01",
+        "scene_id": "scene570",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene570",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene575/request02",
+        "scene_id": "scene575",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene575",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene606/request01",
+        "scene_id": "scene606",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene606",
+        "request": {
+          "text": "Pick up the red cup with a bird pattern.",
+          "color": "red",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene606/request03",
+        "scene_id": "scene606",
+        "request_id": "request03",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene606",
+        "request": {
+          "text": "Pick up the white cup with a bird pattern.",
+          "color": "white",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene608/request01",
+        "scene_id": "scene608",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene608",
+        "request": {
+          "text": "Pick up the black cup with a bird pattern.",
+          "color": "black",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene633/request02",
+        "scene_id": "scene633",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene633",
+        "request": {
+          "text": "Pick up the white cup with a flower pattern.",
+          "color": "white",
+          "pattern": "flower"
+        }
+      },
+      {
+        "sample_id": "scene634/request02",
+        "scene_id": "scene634",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene634",
+        "request": {
+          "text": "Pick up the blue cup with a leaf pattern.",
+          "color": "blue",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene639/request04",
+        "scene_id": "scene639",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene639",
+        "request": {
+          "text": "Pick up the green cup with a bird pattern.",
+          "color": "green",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene649/request01",
+        "scene_id": "scene649",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene649",
+        "request": {
+          "text": "Pick up the black cup with a bird pattern.",
+          "color": "black",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene652/request02",
+        "scene_id": "scene652",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene652",
+        "request": {
+          "text": "Pick up the red cup with a leaf pattern.",
+          "color": "red",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene665/request04",
+        "scene_id": "scene665",
+        "request_id": "request04",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene665",
+        "request": {
+          "text": "Pick up the red cup with a bird pattern.",
+          "color": "red",
+          "pattern": "bird"
+        }
+      },
+      {
+        "sample_id": "scene708/request02",
+        "scene_id": "scene708",
+        "request_id": "request02",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene708",
+        "request": {
+          "text": "Pick up the blue cup with a leaf pattern.",
+          "color": "blue",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene709/request01",
+        "scene_id": "scene709",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene709",
+        "request": {
+          "text": "Pick up the red cup with a leaf pattern.",
+          "color": "red",
+          "pattern": "leaf"
+        }
+      },
+      {
+        "sample_id": "scene718/request01",
+        "scene_id": "scene718",
+        "request_id": "request01",
+        "level": "L3",
+        "split": "val",
+        "scene_path": "scenes/scene718",
+        "request": {
+          "text": "Pick up the black cup with a flower pattern.",
+          "color": "black",
+          "pattern": "flower"
+        }
+      }
+    ],
+    "test": []
+  }
+}

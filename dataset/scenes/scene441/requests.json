@@ -1,0 +1,26 @@
+[
+  {
+    "request_id": "request03",
+    "text": "Pick up the white cup with a flower pattern.",
+    "color": "white",
+    "pattern": "flower"
+  },
+  {
+    "request_id": "request04",
+    "text": "Pick up the plain yellow cup.",
+    "color": "yellow",
+    "pattern": "plain"
+  },
+  {
+    "request_id": "request02",
+    "text": "Pick up the plain green cup.",
+    "color": "green",
+    "pattern": "plain"
+  },
+  {
+    "request_id": "request01",
+    "text": "Pick up the green cup with a flower pattern.",
+    "color": "green",
+    "pattern": "flower"
+  }
+]

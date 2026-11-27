@@ -1,0 +1,14 @@
+[
+  {
+    "request_id": "request02",
+    "text": "Pick up the plain black cup.",
+    "color": "black",
+    "pattern": "plain"
+  },
+  {
+    "request_id": "request04",
+    "text": "Pick up the red cup with stripes.",
+    "color": "red",
+    "pattern": "stripes"
+  }
+]
